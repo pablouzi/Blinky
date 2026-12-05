@@ -1,0 +1,12 @@
+# Blender backups
+*.blend1
+*.blend2
+*.blend@
+
+# Unrelated local documents
+*.pdf
+
+# OS / temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
